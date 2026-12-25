@@ -1,0 +1,9 @@
+{
+  "project": "FileClearTool",
+  "version": "1.0.0",
+  "generated_at": "2026-12-25T17:27:06",
+  "files": [
+    "bin/DiskCleanerAssistant.exe",
+    "docs/README.md"
+  ]
+}
